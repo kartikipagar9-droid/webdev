@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    
+
     <meta name="viewport" 
             content="width=device-width, initial-scale=1.0">
     
@@ -21,6 +21,11 @@
 
     <header>
         <h1>My Projects</h1>
+
+        <button id="theme-toggle" type="button" 
+                aria-label="Switch to dark mode">
+            🌙 Dark Mode
+        </button>
     </header>
 
     <nav aria-label="Main navigation">
@@ -31,24 +36,24 @@
     </nav>
 
     <main id="main-content">
-        <section>
+        <section class="container">
             <h2>My Work</h2>
-
-            <article>
+            <div class="grid-layout">
+            <div class="grid-item">
                 <h3>Glow Beauty Studio Website</h3>
                 <p>A responsive website built using HTML, CSS and JavaScript.</p>
-            </article>
+            </div>
 
-            <article>
+            <div class="grid-item">
                 <h3>Library Management System</h3>
                 <p>A web application for managing library books.</p>
-            </article>
+            </div>
 
-            <article>
+            <div class="grid-item">
                 <h3>Plant Selling Website</h3>
                 <p>A beginner-friendly website for selling plants online.</p>
-            </article>
-
+            </div>
+            </div>
         </section>
     </main>
 
@@ -56,5 +61,6 @@
         <p>&copy; 2026 My Portfolio.</p>
     </footer>
 
+    <script src="js/script.js"></script>
 </body>
 </html>
