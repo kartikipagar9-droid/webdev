@@ -21,7 +21,15 @@ This project showcases my personal introduction, education, technical skills, pr
 - ARIA labels
 - SEO-friendly meta tags
 - Contact form with JavaScript validation
-- Multiple website pages
+- Multiple website pages 
+- Modern centered Home page hero section
+- Centered About page content and bullet points
+- Responsive project cards using CSS Grid
+- Centered Contact form
+- Hover effects on project cards
+- Dark Mode and Light Mode with Local Storage
+- Responsive navigation menu
+- Mobile, tablet, and desktop support
 
 ## Pages
 
